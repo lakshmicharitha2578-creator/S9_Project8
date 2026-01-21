@@ -1,0 +1,78 @@
+/* Page */
+.page {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #9fb3e2, #2f3be7);
+  min-height: 100vh;
+}
+
+/* Header */
+.head {
+  background-color: hotpink;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Navigation links */
+.link {
+  color: #f0f4ff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Main box */
+.box {
+  background: linear-gradient(135deg, #f8f9ff, #e6ebff);
+  width: 350px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: hotpink;
+}
+
+/* Input */
+.input {
+  width: 80%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #8fa4ff;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #2f3be7;
+  box-shadow: 0 0 6px rgba(47, 59, 231, 0.4);
+}
+
+/* Button */
+.button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #66b1e2, #2f3be7);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(47, 59, 231, 0.4);
+}
+
+/* Temperature text */
+.temp {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #2f3be7;
+}
